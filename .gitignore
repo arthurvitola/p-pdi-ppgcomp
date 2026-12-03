@@ -1,3 +1,6 @@
 .venv/
 fruit_dataset/
 fruit_dataset.tar.gz
+augmented_dataset/
+augmented_dataset.tar.gz
+Prj-PDI-PPGComp-001.pdf
