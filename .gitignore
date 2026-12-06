@@ -8,3 +8,4 @@ yolo11n-cls.pt
 runs/
 log.txt
 unet_best.pt
+.gitignore
