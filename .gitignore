@@ -9,3 +9,6 @@ runs/
 log.txt
 unet_best.pt
 .gitignore
+augmented_dataset.tar.gz
+fruit_dataset.tar.gz
+normalized_dataset.tar.gz
