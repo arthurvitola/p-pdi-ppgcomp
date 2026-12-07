@@ -8,12 +8,12 @@ The repository implements an end-to-end computer vision and digital image proces
 
 | Step | Stage | Description | Colab |
 | :--- | :--- | :--- | :---: |
-| 01 | Dataset Acquisition & Exploration | .tar.gz extraction, metadata inspection, and per-class image montages (640x640 PNG). | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](COLAB_LINK_STEP_01) |
-| 02 | Data Annotation | YOLO bounding-box parsing and side-by-side original vs. annotated class montages. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](COLAB_LINK_STEP_02) |
-| 03 | Data Augmentation | 3x dataset expansion (1,200 images) via logarithmic ($\alpha=5.0$), exponential ($\beta=2.5$), and $7 \times 7$ mean convolution filters. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](COLAB_LINK_STEP_03) |
-| 04 | Data Normalization | YCrCb luminance histogram equalization, class mean prototypes, mean histograms, and bin-wise variance analysis. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](COLAB_LINK_STEP_04) |
-| 05 | Object Segmentation | Conversion of manual polygon labels ($\ge 50\%$ per class) to binary masks, U-Net training (BCE + Dice), and bounding-rectangle extraction. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](COLAB_LINK_STEP_05) |
-| 06 | Classification & Comparison | Stratified 80/10/10 evaluation comparing an RBF-SVM on bounding-box features (HSV, RGB, HOG, Hu moments) against YOLO11n-cls on full images via ROC curves. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](COLAB_LINK_STEP_06) |
+| 01 | Dataset Acquisition & Exploration | .tar.gz extraction, metadata inspection, and per-class image montages (640x640 PNG). | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arthurvitola/p-pdi-ppgcomp/blob/main/step01_dataset.ipynb) |
+| 02 | Data Annotation | YOLO bounding-box parsing and side-by-side original vs. annotated class montages. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arthurvitola/p-pdi-ppgcomp/blob/main/step02_annotation.ipynb) |
+| 03 | Data Augmentation | 3x dataset expansion (1,200 images) via logarithmic ($\alpha=5.0$), exponential ($\beta=2.5$), and $7 \times 7$ mean convolution filters. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arthurvitola/p-pdi-ppgcomp/blob/main/step03_augmentation.ipynb) |
+| 04 | Data Normalization | YCrCb luminance histogram equalization, class mean prototypes, mean histograms, and bin-wise variance analysis. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arthurvitola/p-pdi-ppgcomp/blob/main/step04_normalization.ipynb) |
+| 05 | Object Segmentation | Conversion of manual polygon labels ($\ge 50\%$ per class) to binary masks, U-Net training (BCE + Dice), and bounding-rectangle extraction. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arthurvitola/p-pdi-ppgcomp/blob/main/step05_segmentation.ipynb) |
+| 06 | Classification & Comparison | Stratified 80/10/10 evaluation comparing an RBF-SVM on bounding-box features (HSV, RGB, HOG, Hu moments) against YOLO11n-cls on full images via ROC curves. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arthurvitola/p-pdi-ppgcomp/blob/main/step06_classification.ipynb) |
 
 ---
 
