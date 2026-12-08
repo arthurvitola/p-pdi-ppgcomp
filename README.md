@@ -44,7 +44,7 @@ Due to GitHub file size limits, the compressed dataset archives (.tar.gz) are ho
 ## Repository Structure
 
 ```text
-│
+p-pdi-ppgcomp
 ├── step01_dataset.ipynb
 ├── step02_annotation.ipynb
 ├── step03_augmentation.ipynb
