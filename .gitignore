@@ -12,3 +12,6 @@ unet_best.pt
 augmented_dataset.tar.gz
 fruit_dataset.tar.gz
 normalized_dataset.tar.gz
+predicted_masks/
+predicted_masks_labels/
+predicted_mask_labels
