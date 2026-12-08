@@ -44,13 +44,13 @@ Due to GitHub file size limits, the compressed dataset archives (.tar.gz) are ho
 ## Repository Structure
 
 ```text
-├── notebooks/
-│   ├── step01_dataset.ipynb
-│   ├── step02_annotation.ipynb
-│   ├── step03_augmentation.ipynb
-│   ├── step04_normalization.ipynb
-│   ├── step05_segmentation.ipynb
-│   └── step06_classification.ipynb
+│
+├── step01_dataset.ipynb
+├── step02_annotation.ipynb
+├── step03_augmentation.ipynb
+├── step04_normalization.ipynb
+├── step05_segmentation.ipynb
+├── step06_classification.ipynb
 ├── fruit_dataset/
 │   ├── fruit_dataset/              # 10 class subdirectories (<id>-<seq>-<V1|V2>-<B|W>.png)
 │   ├── fruit_dataset_labels/       # YOLO bounding-box annotations (.txt)
